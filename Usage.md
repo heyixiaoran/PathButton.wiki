@@ -4,3 +4,9 @@
                                          Height="50" 
                                          PathData="M0,0L25.194,16 0,32z"/>
 ```
+
+You can also set the brush in any status.
+* DefaultFillBrush
+* MouseOverBrush
+* IsPressedBrush
+* IsEnabledBrush
